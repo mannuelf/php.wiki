@@ -15,3 +15,12 @@ Selection of articles around clean code, Please try and work through them all?
 # Light Reading on MVC
 https://blog.codinghorror.com/understanding-model-view-controller/
 
+# SOLID
+http://deviq.com/solid/
+
+# PHP Unit
+https://phpunit.readthedocs.io/en/latest/
+
+
+# PHPDOTENV
+https://github.com/vlucas/phpdotenv

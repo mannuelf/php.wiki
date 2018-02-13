@@ -1,1 +1,1 @@
-Welcome to the php wiki!
+All the answers you seek lay within these pages.
